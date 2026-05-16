@@ -1,0 +1,6 @@
+streamlit
+nltk
+pandas
+plotly
+wordcloud
+matplotlib
